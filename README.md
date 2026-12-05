@@ -1,6 +1,6 @@
 # MiniBreaker
 
-[**Download MiniBreaker-Bip6.zab**](https://github.com/bowlperson/minibreaker/releases/latest/download/MiniBreaker-Bip6.zab)
+[**Download MiniBreaker-Bip6.zab**](https://github.com/bowlperson/minibreaker/raw/refs/heads/main/downloads/MiniBreaker-Bip6.zab)
 
 MiniBreaker is an offline arcade game for the **Amazfit Bip 6**. This build targets device source **10158337** at **390 × 450**, with Zepp OS API target **4.2.0**. The intended firmware is **4.6.0.3**.
 
