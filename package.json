@@ -1,0 +1,12 @@
+{
+  "name": "minibreaker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "zpm build --sources 10158337 --jsc bin --prune --no-ip --legacy-zpk-name"
+  },
+  "devDependencies": {
+    "@zeppos/zpm": "3.5.0"
+  }
+}
